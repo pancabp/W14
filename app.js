@@ -19,7 +19,7 @@ app.get("/", (req, res) => {
     res.json({
         success: true,
         message: "Student Management API🚀 - Praktikum Pemrograman Dasar",
-        developer: "Yusuf Nurfayzal"
+        developer: "Panca Buana Putra"
     });
 });
 
